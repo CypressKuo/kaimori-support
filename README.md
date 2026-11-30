@@ -4,6 +4,8 @@
 
 Welcome to the official support and legal repository for **Kaimori** — a minimalist personal grocery memory app that helps you check *"Have I bought this? Did I like it? What did I pay last time?"* in 10 seconds at the supermarket shelf.
 
+- **Download on iOS**: [App Store](https://apps.apple.com/app/id6840008567)
+
 ---
 
 ## Support & Feedback
