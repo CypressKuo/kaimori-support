@@ -2,29 +2,38 @@
 
 **English** | [繁體中文](./PRIVACY_POLICY.zh-TW.md) | [日本語](./PRIVACY_POLICY.ja.md)
 
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-12-03
 
 ---
 
 ## Your Data Belongs Only to You
 
-**Kaimori** is built with a **Local-First** architecture. We respect your privacy and design our app around zero personal data collection.
+**Kaimori** is built with a **Local-First** architecture. We respect your privacy and design our app around data minimization, zero tracking, and zero ads.
 
-### 1. Local Data Storage
-- All categories, product names, brands, photos, ratings, notes, and price history records you create in Kaimori are stored **exclusively on your device**.
-- We do not operate servers that collect or access your personal shopping records.
+### 1. Local-Only Mode (Signed Out)
+- If you do not sign in, all categories, product names, brands, photos, ratings, notes, and price history records you create in Kaimori remain **exclusively on your device** and are never transmitted to external servers.
 
-### 2. No Data Collection, No Tracking, No Ad SDKs
-- Kaimori **does not collect, track, analyze, sell, or transmit** any personal information or usage analytics.
-- Kaimori **does not include** any third-party advertising SDKs or tracking frameworks.
+### 2. Optional Sign-In & Cloud Sync (Kaimori Pro)
+- **Account Information (Data Minimization):** If you choose to sign in with Apple or Google, we store only your User ID and optional email address (Apple "Hide My Email" supported) in Google Firebase. We **do not** collect or store your real name in our database.
+- **Cross-Device Cloud Sync:** When you sign in and subscribe to **Kaimori Pro**, your categories, product records, price history, and compressed product thumbnails are synced over encrypted connections to your isolated Google Firebase (Cloud Firestore & Cloud Storage) workspace solely for your own cross-device access and backup.
+- **Subscription Verification:** When purchasing or restoring a subscription, store transaction receipts are verified server-side to confirm your Kaimori Pro entitlement and monthly AI credit allowance.
 
-### 3. Device Permissions
-- **Camera & Photo Library (Optional):** Used solely when you choose to take or pick a product photo. Photos are compressed and stored locally inside the app's private container on your device.
-- **Local Notifications (Optional):** Used solely when you enable the "Pending Review 3-Day Reminder" setting. Notifications are scheduled locally on your device without any external push server.
+### 3. Optional AI Smart Entry (Product & Receipt Recognition)
+- **On-Device Pre-Screening:** When you explicitly tap an AI scan action, images are screened offline on your device first for clarity and receipt structure.
+- **Cloud Recognition Without Model Training:** Only after you explicitly trigger AI recognition and pass pre-screening is the compressed image transmitted securely to Google Cloud Vertex AI (Gemini) to extract product name, brand, category, price, or receipt line items. **Your images are used solely to return recognition results and are never used to train AI models.**
+- **AI Credit Ledger & Anti-Abuse Records:** To maintain accurate AI credit balances and prevent abuse, the server maintains an owner-read-only credit ledger under your account (deleted when you delete your account) and retains de-identified system logs (containing no product details, photos, or personal information) for a limited period (30 days). To prevent repeated free-trial abuse, a non-reversible cryptographic hash (containing no recoverable personal data) is recorded when the one-time free trial is claimed.
+
+### 4. No Tracking, No Ad SDKs, No Data Selling
+- Kaimori **does not track** you across apps or websites (Tracking = No) and **does not include** any third-party advertising SDKs or behavioral tracking frameworks.
+- We never sell or rent your personal data or shopping records to third parties.
+
+### 5. Device Permissions
+- **Camera & Photo Library (Optional):** Used solely when you take or select product thumbnails or initiate AI package/receipt scanning.
+- **Local Notifications (Optional):** Used solely when you enable the "Pending Review 3-Day Reminder" setting, scheduled locally without any external push server.
 - **File Export & Import (Optional):** When exporting or importing JSON backups, files are handled directly through the system Files interface under your control.
 
-### 4. Future Optional Features
-- If optional cloud sync, family sharing, or AI photo recognition features are introduced in the future, data transmission will occur only if you explicitly sign in and opt in. This Privacy Policy will be updated accordingly prior to launch.
+### 6. Account & Data Deletion
+- You can permanently delete your account and all cloud-stored categories, products, price records, credit ledger entries, and photos at any time inside the app via **Menu & Settings → Account Management → Delete Account & Cloud Data**, and choose whether to keep or erase your local device records.
 
-### 5. Contact Us
+### 7. Contact Us
 If you have any questions regarding this Privacy Policy, please reach out via [Kaimori Support Issues](https://github.com/CypressKuo/kaimori-support/issues).
