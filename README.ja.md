@@ -27,6 +27,8 @@
 - [不具合報告（Bug Report）](https://github.com/CypressKuo/kaimori-support/issues/new?template=bug_report.md)
 - [機能のご要望（Feature Request）](https://github.com/CypressKuo/kaimori-support/issues/new?template=feature_request.md)
 
+Kaimori が日々の買い物のお役に立ちましたら、[App Store](https://apps.apple.com/app/id6840008567) でのレビューやご家族・ご友人へのシェアをぜひよろしくお願いいたします！
+
 ---
 
 ## プライバシーポリシー

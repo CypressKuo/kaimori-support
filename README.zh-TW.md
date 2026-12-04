@@ -27,6 +27,8 @@
 - [回報問題（Bug Report）](https://github.com/CypressKuo/kaimori-support/issues/new?template=bug_report.md)
 - [功能建議（Feature Request）](https://github.com/CypressKuo/kaimori-support/issues/new?template=feature_request.md)
 
+如果 Kaimori 對您的日常採買有幫助，歡迎在 [App Store](https://apps.apple.com/app/id6840008567) 留下評價或分享給親友！
+
 ---
 
 ## 隱私權政策

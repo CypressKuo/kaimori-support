@@ -27,6 +27,8 @@ If you encounter any issues, bugs, or have feature suggestions, please open an i
 - [Bug Report](https://github.com/CypressKuo/kaimori-support/issues/new?template=bug_report.md)
 - [Feature Request](https://github.com/CypressKuo/kaimori-support/issues/new?template=feature_request.md)
 
+If Kaimori helps with your everyday shopping, feel free to leave a review on the [App Store](https://apps.apple.com/app/id6840008567) or share it with friends and family!
+
 ---
 
 ## Privacy Policy
