@@ -2,7 +2,7 @@
 
 [English](./README.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | **Português (Brasil)** | [Deutsch](./README.de.md) | [Français](./README.fr.md)
 
-Boas-vindas à página de suporte e informações legais do **Kaimori** — um app independente de memória de compras pessoais feito para ajudar você a conferir em 10 segundos diante da prateleira do mercado: *"Eu já comprei isso? Gostei? Quanto paguei da última vez?"*.
+Boas-vindas à página de suporte e informações legais do **Kaimori**, um app independente de memória de compras pessoais feito para ajudar você a conferir em 10 segundos diante da prateleira do mercado: *"Eu já comprei isso? Gostei? Quanto paguei da última vez?"*.
 
 - **Baixar no iOS**: [App Store](https://apps.apple.com/app/id6840008567)
 

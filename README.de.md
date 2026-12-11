@@ -2,7 +2,7 @@
 
 [English](./README.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md) | **Deutsch** | [Français](./README.fr.md)
 
-Willkommen auf der Support- und Rechtsseite von **Kaimori** — einer unabhängig entwickelten Einkaufsgedächtnis-App, mit der du direkt am Supermarktregal in 10 Sekunden nachsehen kannst: *„Habe ich das schon mal gekauft? Hat es mir gefallen? Was habe ich letztes Mal bezahlt?“*
+Willkommen auf der Support- und Rechtsseite von **Kaimori**, einer unabhängig entwickelten Einkaufsgedächtnis-App, mit der du direkt am Supermarktregal in 10 Sekunden nachsehen kannst: *„Habe ich das schon mal gekauft? Hat es mir gefallen? Was habe ich letztes Mal bezahlt?“*
 
 - **Für iOS laden**: [App Store](https://apps.apple.com/app/id6840008567)
 
@@ -14,7 +14,7 @@ Kaimori wächst Schritt für Schritt anhand eures Feedbacks. Aktuell prüfen wir
 
 - **Merkliste (Einkaufswunschliste)**: Produkte, die Freunde empfehlen oder die du unterwegs entdeckst, einfach vormerken und nach dem Kauf direkt zur Bewertung verschieben.
 - **Geteilte Haushaltslisten**: Favoriten, Fehlkäufe und Einkaufslisten gemeinsam mit Partner:in oder Familie pflegen.
-- **Android-Version**: Dein Einkaufsgedächtnis nahtlos zwischen iOS- und Android-Geräten synchronisieren.
+- **Android-Version**: Dein Einkaufsgedächtnis zwischen iOS- und Android-Geräten synchronisieren.
 
 Freust du dich besonders auf eine dieser Funktionen oder hast eine andere Idee? Schreib sie uns gern über [Funktionswunsch (Feature Request)](https://github.com/CypressKuo/kaimori-support/issues/new?template=feature_request.md)!
 
