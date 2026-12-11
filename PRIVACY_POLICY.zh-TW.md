@@ -1,6 +1,6 @@
 # Kaimori（買物記憶）— 隱私權政策
 
-[English](./PRIVACY_POLICY.md) | **繁體中文** | [日本語](./PRIVACY_POLICY.ja.md)
+[English](./PRIVACY_POLICY.md) | **繁體中文** | [日本語](./PRIVACY_POLICY.ja.md) | [한국어](./PRIVACY_POLICY.ko.md) | [Español](./PRIVACY_POLICY.es.md) | [Português (Brasil)](./PRIVACY_POLICY.pt-BR.md) | [Deutsch](./PRIVACY_POLICY.de.md) | [Français](./PRIVACY_POLICY.fr.md)
 
 **最後更新日期：** 2026-12-08
 

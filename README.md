@@ -1,6 +1,6 @@
 # Kaimori — Support & Legal
 
-**English** | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md)
+**English** | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md) | [Deutsch](./README.de.md) | [Français](./README.fr.md)
 
 Welcome to the support and legal page for **Kaimori** — an indie-built personal grocery memory app that helps you check *"Have I bought this? Did I like it? What did I pay last time?"* in 10 seconds at the supermarket shelf.
 

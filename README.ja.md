@@ -1,6 +1,6 @@
 # Kaimori（買い物記憶）— サポート・規約
 
-[English](./README.md) | [繁體中文](./README.zh-TW.md) | **日本語**
+[English](./README.md) | [繁體中文](./README.zh-TW.md) | **日本語** | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md) | [Deutsch](./README.de.md) | [Français](./README.fr.md)
 
 **Kaimori（買い物記憶）** の公式サポート・規約リポジトリへようこそ。Kaimori は、スーパーやドラッグストアの売り場で「買ったことがある？リピ買い？ハズレ？前回の価格は？」を 10 秒で確認できる、個人の買い物記憶メモアプリです。
 

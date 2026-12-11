@@ -1,6 +1,6 @@
 # Kaimori（買物記憶）— 支援與說明
 
-[English](./README.md) | **繁體中文** | [日本語](./README.ja.md)
+[English](./README.md) | **繁體中文** | [日本語](./README.ja.md) | [한국어](./README.ko.md) | [Español](./README.es.md) | [Português (Brasil)](./README.pt-BR.md) | [Deutsch](./README.de.md) | [Français](./README.fr.md)
 
 這裡是個人獨立開發 App **Kaimori（買物記憶）** 的公開支援與說明頁面。Kaimori 專注在日常採買記憶，幫您在超市貨架前 10 秒內確認「買過沒？好不好吃／好不好用？上次買多少錢？」。
 
