@@ -12,7 +12,7 @@ Willkommen auf der Support- und Rechtsseite von **Kaimori**, einer unabhängig e
 
 Kaimori wächst Schritt für Schritt anhand eures Feedbacks. Aktuell prüfen wir unter anderem folgende Ideen (Zeitpläne ohne Gewähr):
 
-- **Merkliste (Einkaufswunschliste)**: Produkte, die Freunde empfehlen oder die du unterwegs entdeckst, einfach vormerken und nach dem Kauf direkt zur Bewertung verschieben.
+- ✅ **Merkliste (Einkaufswunschliste, bereits verfügbar)**: Produkte, die Freunde empfehlen oder die du unterwegs entdeckst, einfach vormerken und nach dem Kauf direkt zur Bewertung verschieben.
 - **Geteilte Haushaltslisten**: Favoriten, Fehlkäufe und Einkaufslisten gemeinsam mit Partner:in oder Familie pflegen.
 - **Android-Version**: Dein Einkaufsgedächtnis zwischen iOS- und Android-Geräten synchronisieren.
 

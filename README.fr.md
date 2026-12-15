@@ -12,7 +12,7 @@ Bienvenue sur la page d'assistance et de mentions légales de **Kaimori**, une a
 
 Kaimori continue d'évoluer grâce à vos retours. Voici quelques pistes actuellement à l'étude (sans calendrier fixe) :
 
-- **Liste d'envies (À acheter)** : Enregistrez les produits recommandés par vos proches ou repérés en ligne, puis basculez-les dans vos avis en attente une fois achetés.
+- ✅ **Liste d'envies (À acheter, déjà disponible)** : Enregistrez les produits recommandés par vos proches ou repérés en ligne, puis basculez-les dans vos avis en attente une fois achetés.
 - **Listes partagées du foyer** : Gérez ensemble vos incontournables, produits à éviter et articles à acheter avec votre partenaire ou votre famille.
 - **Version Android** : Synchronisez facilement votre mémoire de courses entre appareils iOS et Android.
 

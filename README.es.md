@@ -12,7 +12,7 @@ Te damos la bienvenida a la página de soporte y aviso legal de **Kaimori**, una
 
 Kaimori sigue evolucionando gracias a los comentarios de quienes la usan. Estas son algunas direcciones que estamos explorando (las fechas pueden cambiar):
 
-- **Lista de deseos (Por comprar)**: Guarda productos recomendados por amistades o que viste al navegar, y pásalos a tu cola de reseñas pendientes una vez comprados.
+- ✅ **Lista de deseos (Por comprar, ya disponible)**: Guarda productos recomendados por amistades o que viste al navegar, y pásalos a tu cola de reseñas pendientes una vez comprados.
 - **Listas compartidas en casa**: Mantén favoritos, productos a evitar y cosas por comprar junto con tu pareja o familia.
 - **Versión para Android**: Sincroniza tu memoria de compras sin problemas entre dispositivos iOS y Android.
 

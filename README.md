@@ -12,7 +12,7 @@ Kaimori is an indie personal grocery memory app. It helps you check *"Have I bou
 
 Planned features (timelines may change):
 
-- **Wishlist (To-Buy List)**: Save items recommended by friends or spotted while browsing, then move them into your review queue once purchased.
+- ✅ **Wishlist (To-Buy List, Available Now)**: Save items recommended by friends or spotted while browsing, then move them into your review queue once purchased.
 - **Shared Household Lists**: Maintain favorites, skips, and to-buy items together with your partner or family.
 - **Android version**: Sync your shopping memory across iOS and Android devices.
 

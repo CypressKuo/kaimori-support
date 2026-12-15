@@ -12,7 +12,7 @@ Boas-vindas à página de suporte e informações legais do **Kaimori**, um app 
 
 O Kaimori continua evoluindo com base no feedback de quem usa no dia a dia. Entre os caminhos que estamos explorando estão (prazos sujeitos a alteração):
 
-- **Lista de desejos (Para comprar)**: Salve itens recomendados por amigos ou vistos nas redes sociais e mova tudo para a fila de avaliação assim que comprar.
+- ✅ **Lista de desejos (Para comprar, já disponível)**: Salve itens recomendados por amigos ou vistos nas redes sociais e mova tudo para a fila de avaliação assim que comprar.
 - **Listas compartilhadas da casa**: Mantenha favoritos, itens para evitar e compras pendentes junto com sua família ou parceiro(a).
 - **Versão para Android**: Sincronize sua memória de compras sem complicação entre dispositivos iOS e Android.
 
