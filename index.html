@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kaimori：買物記憶•回購筆記</title>
+  <meta name="description" content="站在超市貨架前 10 秒確認買過沒、好不好用、上次買多少錢。免費、無廣告、免登入、離線可用。" />
+  <meta property="og:title" content="Kaimori：買物記憶•回購筆記" />
+  <meta property="og:description" content="逛超市 10 秒確認必買與避雷。免登入、無廣告、核心離線功能永久免費。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cypresskuo.github.io/kaimori-support/" />
+  <meta property="og:image" content="https://cypresskuo.github.io/kaimori-support/assets/og-cover.jpg" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --bg-end: #eef4f7;
+      --card: #ffffff;
+      --border: rgba(28, 34, 31, 0.08);
+      --brand: #2f6f86;
+      --brand-hover: #245a6e;
+      --brand-soft: #e5f2f7;
+      --text: #1c221f;
+      --text-sub: #636e69;
+      --shadow: 0 10px 30px rgba(28, 34, 31, 0.06);
+      --radius: 20px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121413;
+        --bg-end: #161d20;
+        --card: #1c1f1d;
+        --border: rgba(255, 255, 255, 0.1);
+        --brand: #8ed0e6;
+        --brand-hover: #a6dcf0;
+        --brand-soft: #1a2d34;
+        --text: #f2f5f3;
+        --text-sub: #9ca8a2;
+        --shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, var(--bg) 0%, var(--bg-end) 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Kaku Gothic ProN", "PingFang TC", "Noto Sans TC", "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 20px 56px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .brand-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand-mini img {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-switch button.active {
+      background: var(--brand);
+      color: var(--bg);
+    }
+
+    @media (prefers-color-scheme: light) {
+      .lang-switch button.active {
+        color: #ffffff;
+      }
+    }
+
+    .hero {
+      text-align: center;
+      padding: 12px 0 36px;
+    }
+
+    .hero-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      margin: 0 auto 14px;
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      max-width: 720px;
+    }
+
+    .hero p.lead {
+      margin: 0 auto 24px;
+      font-size: clamp(16px, 2.2vw, 19px);
+      color: var(--text-sub);
+      max-width: 600px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brand);
+      background: var(--brand-soft);
+      border: 1px solid var(--border);
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--brand);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 16px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(47, 111, 134, 0.25);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .btn-primary {
+        color: #121413;
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-hover);
+      transform: translateY(-1px);
+    }
+
+    .sub-note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 28px 0 44px;
+    }
+
+    @media (max-width: 760px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+    }
+
+    .shot {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    @media (max-width: 760px) {
+      .features {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-sub);
+    }
+
+    .footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .footer a {
+      color: var(--brand);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <a class="brand-mini" href="./">
+        <img src="./assets/icon.png" alt="Kaimori" />
+        <span>Kaimori</span>
+      </a>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button type="button" data-lang="zh-Hant">繁中</button>
+        <button type="button" data-lang="ja">日本語</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-icon" src="./assets/icon.png" alt="Kaimori App Icon" />
+      <h1 id="hero-title"></h1>
+      <p class="lead" id="hero-lead"></p>
+      <div class="trust-row" id="trust-row"></div>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://apps.apple.com/app/id6840008567" id="cta-btn" rel="noopener"></a>
+      </div>
+      <p class="sub-note" id="sub-note"></p>
+    </section>
+
+    <section class="gallery" id="gallery" aria-label="Screenshots"></section>
+
+    <section class="features" id="features"></section>
+
+    <footer class="footer">
+      <div class="footer-links" id="footer-links"></div>
+      <div id="footer-other-langs">
+        <a href="https://github.com/CypressKuo/kaimori-support/blob/main/README.ko.md">한국어</a> ·
+        <a href="https://github.com/CypressKuo/kaimori-support/blob/main/README.es.md">Español</a> ·
+        <a href="https://github.com/CypressKuo/kaimori-support/blob/main/README.pt-BR.md">Português</a> ·
+        <a href="https://github.com/CypressKuo/kaimori-support/blob/main/README.de.md">Deutsch</a> ·
+        <a href="https://github.com/CypressKuo/kaimori-support/blob/main/README.fr.md">Français</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const REPO = "https://github.com/CypressKuo/kaimori-support";
+    const APP_STORE = "https://apps.apple.com/app/id6840008567";
+
+    const COPY = {
+      "zh-Hant": {
+        htmlLang: "zh-Hant",
+        pageTitle: "Kaimori：買物記憶•回購筆記",
+        heroTitle: "逛超市 10 秒確認必買與避雷",
+        heroLead: "拍下商品包裝照，記下好不好用與上次價格。站在貨架前打開就能查，不用再憑印象猜。",
+        pills: ["無廣告", "免登入", "離線可用"],
+        cta: "前往 App Store 免費下載",
+        subNote: "支援 iOS 17+ / iPadOS 17+ ・ Android 版準備中",
+        features: [
+          {
+            title: "實拍分類與歷史價格",
+            desc: "依品類收納包裝照與必買、普通、避雷、待評價標籤，單行顯示歷史最低價與均價，也能依賣場篩選。"
+          },
+          {
+            title: "AI 拍包裝與掃收據",
+            desc: "懶得手動輸入可以拍包裝或收據批次建檔。登入帳號贈送 5 點免費試用，核心離線功能永久免費。"
+          },
+          {
+            title: "採買清單與分享圖卡",
+            desc: "常買品與新品列在同一份離線清單，結算後轉入待評價並於 3 天後提醒。分類可匯出 9:16 或 1:1 分享圖卡。"
+          }
+        ],
+        links: [
+          ["隱私權政策", `${REPO}/blob/main/PRIVACY_POLICY.zh-TW.md`],
+          ["回報問題", `${REPO}/issues/new?template=bug_report.md`],
+          ["功能建議", `${REPO}/issues/new?template=feature_request.md`],
+          ["App Store", APP_STORE]
+        ]
+      },
+      ja: {
+        htmlLang: "ja",
+        pageTitle: "Kaimori - 買い物記憶メモ",
+        heroTitle: "売り場で10秒、リピ買いもハズレも即確認",
+        heroLead: "パッケージ写真と感想・価格をまとめて記録。棚の前で開くだけで「前買ったっけ？」がすぐ分かります。",
+        pills: ["広告なし", "登録不要", "オフラインOK"],
+        cta: "App Store で無料ダウンロード",
+        subNote: "iOS 17+ / iPadOS 17+ 対応 ・ Android 版も準備中",
+        features: [
+          {
+            title: "写真比較と最安値・平均価格",
+            desc: "カテゴリ別に商品写真と評価バッジを整理。過去の最安値・平均価格を1行で確認でき、お店ごとの絞り込みにも対応します。"
+          },
+          {
+            title: "AI スマート登録",
+            desc: "レシートや商品パッケージを撮影してまとめて登録できます。ログインで無料お試し5クレジット付き。基本機能はずっと無料です。"
+          },
+          {
+            title: "買い物リスト＆シェア画像",
+            desc: "オフラインで使える買い物リストから購入後の一括精算・3日後リマインドまで対応。9:16や1:1のまとめ画像も書き出せます。"
+          }
+        ],
+        links: [
+          ["プライバシーポリシー", `${REPO}/blob/main/PRIVACY_POLICY.ja.md`],
+          ["不具合報告", `${REPO}/issues/new?template=bug_report.md`],
+          ["機能のご要望", `${REPO}/issues/new?template=feature_request.md`],
+          ["App Store", APP_STORE]
+        ]
+      },
+      en: {
+        htmlLang: "en",
+        pageTitle: "Kaimori: Shopping Memory",
+        heroTitle: "Check what to rebuy or skip in 10 seconds",
+        heroLead: "Save package photos, short notes, and past prices so you never have to guess in front of a grocery shelf again.",
+        pills: ["No ads", "No sign-in required", "100% offline"],
+        cta: "Download Free on the App Store",
+        subNote: "Requires iOS 17+ / iPadOS 17+ ・ Android version in progress",
+        features: [
+          {
+            title: "Visual shelves & price context",
+            desc: "Group photos with Buy Again, Neutral, Avoid, or To Review badges, one-line lowest and average prices, and store filters."
+          },
+          {
+            title: "AI package & receipt scan",
+            desc: "Skip manual typing by scanning a shelf tag or receipt. Sign in for 5 free trial credits; core offline features stay free forever."
+          },
+          {
+            title: "Shopping list & share cards",
+            desc: "Plan trips offline, settle checked buys to To Review with a 3-day reminder, and export 9:16 or 1:1 pick cards."
+          }
+        ],
+        links: [
+          ["Privacy Policy", `${REPO}/blob/main/PRIVACY_POLICY.md`],
+          ["Report a Bug", `${REPO}/issues/new?template=bug_report.md`],
+          ["Feature Request", `${REPO}/issues/new?template=feature_request.md`],
+          ["App Store", APP_STORE]
+        ]
+      }
+    };
+
+    const SLIDES = ["01_category", "02_ai_receipt", "03_home", "04_shopping_list"];
+
+    function detectLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get("lang");
+      if (q && COPY[q]) return q;
+      const nav = (navigator.language || "").toLowerCase();
+      if (nav.startsWith("ja")) return "ja";
+      if (nav.startsWith("zh")) return "zh-Hant";
+      return "en";
+    }
+
+    function render(lang) {
+      const c = COPY[lang] || COPY.en;
+      document.documentElement.lang = c.htmlLang;
+      document.title = c.pageTitle;
+      document.getElementById("hero-title").textContent = c.heroTitle;
+      document.getElementById("hero-lead").textContent = c.heroLead;
+      document.getElementById("cta-btn").textContent = c.cta;
+      document.getElementById("sub-note").textContent = c.subNote;
+
+      document.querySelectorAll(".lang-switch button").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+
+      const trustRow = document.getElementById("trust-row");
+      trustRow.innerHTML = c.pills.map((p) => `<span class="pill">${p}</span>`).join("");
+
+      const gallery = document.getElementById("gallery");
+      gallery.innerHTML = SLIDES.map(
+        (s) => `<div class="shot"><img src="./assets/${lang}/${s}.jpg" alt="${c.pageTitle}" loading="lazy" /></div>`
+      ).join("");
+
+      const features = document.getElementById("features");
+      features.innerHTML = c.features
+        .map((f) => `<article class="card"><h2>${f.title}</h2><p>${f.desc}</p></article>`)
+        .join("");
+
+      const links = document.getElementById("footer-links");
+      links.innerHTML = c.links
+        .map(([label, href]) => `<a href="${href}" rel="noopener">${label}</a>`)
+        .join("");
+    }
+
+    document.querySelectorAll(".lang-switch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", lang);
+        window.history.replaceState({}, "", url);
+        render(lang);
+      });
+    });
+
+    render(detectLang());
+  </script>
+</body>
+</html>
